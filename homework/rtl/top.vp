@@ -1,0 +1,28 @@
+module top(RST_N, CLK, VALID, DATA_IN, PARITY_MODE, TXD);
+	input 	wire RST_N;
+	input 	wire CLK;
+	input 	wire VALID;
+	input 	wire[7:0] DATA_IN;
+	input 	wire[1:0] PARITY_MODE;
+	output	wire TXD;
+
+`protected
+
+    MTI!#I>zH,-a'V<Q74^H5>KHHvH{r5J-\?5\_[Mlvb|Ex5[+A^!Tr+I@QA!VJ8@UzCH-O!K\{p9}
+    rknR\,xj!v<[some;-'7n$#FI@A$@<\[~{<!Z>s$YH!<kAs]xWVoO'~1?p[<\,1joGJ^\[5V{p+[
+    *WEX^m]Oo*zrG''D**BH|p?_?n*?[o}iupYmA\@UBpi,'GHzT7[]B1eK7?**GmEA@\l'?sXO*;z'
+    @e,-Cox7<\BO+pmxUkD#}UYpoH9Q!A7W^5~9XYQ_'\GYCa!=IEZe[m5\@]zL.[*[xNY+|ZQ['F$\
+    DkVlxVg~E<'#}C@AD<!lw$;{U'}k]kQrUl}pGY@aX[QR"_DmuYA;DD,m$zo][nY-C~>+{u\ei6oX
+    wz0ooariU1[rZ>To?IR1X510111E}VDp=s5_z@leG#$uC''[7r+O'n@D71J$l{EV5C}\[4w]V<R'
+    ZQ^@Yr8"^vi}N=I;uo;w'jX=rOo,$EV?W=kKQzKT_^GU[=l7kkTEG$<>ntls]=$]o[%jQo=njHlK
+    |rCJpGiYmB-QZynY4vXDisC>\C$xeiEvo?vk2YG]#>Xpacr\pKv?Ea_UWHsD,[?}r$cm<=HkIuaJ
+    $J{\#!15=v'L;lp3Q?YDCe{GV,[?_@Q$BA-nT73>\3G_5p3GY*j[1k-H77aw|^5UBOu\@QkZBI,*
+    =Ls*$O-eu~wTB>5e#_WTwDpQU,wG='-G[~HjJ~I*=p?]Q<I;YDX*~BE'sZ8vmoBkIa,wU;5n{D1m
+    $>x&2{J<7sAn~]B'x1'G[$?<<_l2rJj]'1O7u';1?<]1vHr<1*$Um}XZD;Iw$\zk',]Jv7,-/wpr
+    km+<w^?pr%[AIX1YEC~\=A#{u$I!!!\vsC+$a~E>WDL9RKEUOC#^(xn*Io;^?oz-Qs-@$Ru$55@Y
+    ^wN0y'7k*7QECR},]!CpKQ}{rveIAmC_k6TO[z7'=@oD[H1saZe'2'$U]!#{HH^}J1s!7W-}*OEU
+    ZH+{@s#O3+!C2ZYD^r7nN]KI$ck51@5KuU~SOum+@nvi&
+`endprotected
+
+endmodule
+

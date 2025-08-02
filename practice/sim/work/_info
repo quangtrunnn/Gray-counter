@@ -1,0 +1,96 @@
+m255
+K4
+z2
+!s12c _opt
+Z0 !s99 nomlopt
+!s11f vlog 2023.3 2023.07, Jul 17 2023
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z1 d/ictc/student_data/quangtrung/12_ss12/practice/sim
+T_opt
+!s110 1751784645
+Vz4ffmJZJV;o[0>CAW]Gjl3
+04 10 4 work test_bench fast 0
+=1-bc2411fb702e-686a1cc4-82ae7-2965e3
+R0
+!s12b OEM100
+!s124 OEM10U2 
+o-quiet -auto_acc_if_foreign -work work -debugdb +acc
+Z2 tCvgOpt 0
+n@_opt
+OL;O;2023.3;77
+R1
+vtest_bench
+Z3 2../rtl/top.vp|../tb/test_bench.v
+Z4 !s110 1751815312
+!i10b 1
+!s100 D2Pck1gO]XBj48F6R@[fH2
+IE35cjIeczl12@oXPiSC6M0
+R1
+w1751784636
+Z5 8../tb/test_bench.v
+Z6 F../tb/test_bench.v
+!i122 3
+Z7 L0 3 122
+Z8 VDg1SIo80bB@j0V0VzS_@n1
+Z9 OL;L;2023.3;77
+r1
+!s85 0
+31
+Z10 !s108 1751815312.000000
+Z11 !s107 ../tb/test_bench.v|../rtl/top.vp|
+Z12 !s90 -f|compile.f|
+!i113 0
+Z13 o-L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R2
+vtestbench
+R3
+!s110 1751783333
+!i10b 1
+!s100 cj7Ya<^[IeJOeQ=Sg5;J41
+IBFUTW;4[H_fMMR<1[EZ3K2
+R1
+w1751782785
+R5
+R6
+!i122 0
+R7
+R8
+R9
+r1
+!s85 0
+31
+!s108 1751783332.000000
+R11
+R12
+!i113 0
+R13
+R2
+vtop
+R3
+R4
+!i10b 1
+!s100 5W88D8M5<b6G]>c3l_k:R2
+IYDEDFBC1Hb2YZ>IWNeCJQ2
+!i119 1
+R1
+w1751783270
+8../rtl/top.vp
+F../rtl/top.vp
+!i122 3
+L0 1 13
+R8
+R9
+r1
+!s85 0
+31
+R10
+R11
+R12
+!i113 0
+R13
+R2

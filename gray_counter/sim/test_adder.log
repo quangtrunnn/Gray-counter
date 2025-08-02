@@ -1,0 +1,16 @@
+# vsim -debugDB -l test_adder.log -voptargs="+acc" -assertdebug -c test_bench -do "log -r /*;run -all;" 
+# Start time: 23:10:28 on Jul 05,2025
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Note: (vsim-8611) Generating debug db.
+# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility.
+# ** Error (suppressible): ../tb/test_bench.v(38): (vopt-7063) Failed to find 'return' in hierarchical name 'return'.
+#         Region: test_bench
+# ** Error (suppressible): ../tb/test_bench.v(79): (vopt-7063) Failed to find 'prev_count' in hierarchical name 'prev_count'.
+#         Region: test_bench
+# ** Error (suppressible): ../tb/test_bench.v(137): (vopt-7063) Failed to find 'test_count' in hierarchical name 'test_count'.
+#         Region: test_bench
+# Optimization failed
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=3, Warnings=1.
+# Error loading design
+# End time: 23:10:29 on Jul 05,2025, Elapsed time: 0:00:01
+# Errors: 3, Warnings: 1

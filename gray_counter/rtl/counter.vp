@@ -1,0 +1,22 @@
+module counter (
+	input 	wire 		clk		 , 
+	input 	wire 		rst_n	 , 
+	input 	wire		count_en , 
+	input 	wire		count_clr,
+	output 	wire [7:0]	count	 , 
+	output 	wire		overflow
+);
+`protected
+
+    MTI!#'^-u:1Tw+W,\{J>]\w[EG!1zwsmB+9o9G;HV7;Y'[s#XoQj^#sOXKUA-}@_XA_)Vx_v3<wI
+    lp~Gl>r>IuAeNX77='pX?kn'kR#ul_=mV;Sj3z[5@Trv@\jU-m{d-'!5a]t=jue~ja#Qa-!-]jR2
+    [BiYw$o_r22[,ZshosKp?X13YIAs+{*a%l'i'jAo[+1@$FprE'2sQ!lh_#2W[x5+jw>>z>Gi*,@5
+    iH=IDXpWF>o<jPUrizBz;W,v53|v-pU^'^XZ'?_2$YjzXJj~<EAVYT+YV;XIJ'Q">{3-[~V{eQ~~
+    ]CDkPXrEG{}es[@*s'"XXQHJ,-T#zo;31mxDm^-UUuCIan,H1@s~]ZGCzpo|7$?;2Ik,x<I[5E${
+    I@nJvovJ7~Pa>]Z[UWwv&K<U~1>1@nrCCK>o\"$k=]PW,l~Y;=EIO]Ub_{*^\}p7.cZwV3]7*xX{
+    >}Ta'A};nHHx}HDM*@Yp<lm<pz;+DZsWj*Y*O}BU@E33m>p]luIWv1k$G?r^:Sp'XT$p5s]Oe7c~
+    T@DAY=nT<\Br~EVs<!'7Z7;f';'Bmo-;N)-I{wl*~}IVn@}Q^~]Dz+]3RRv5v}XzVokaen\s;En*
+    31I5jECU>#5\lEz_XYfUSYq,vQ!pn~$1wY-^veuzY'U,-{aNBG[m{7?use;Vz!2;Mo~Irl~3}13J
+    u[DZ!C=$JB+oE7Y$WaQ^[+j+{5$7*}#w36x*JJo2+R;rro.pT,OB~1R$kp3mokT0jW^YsIU
+`endprotected
+endmodule
